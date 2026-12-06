@@ -1,0 +1,70 @@
+PRICE OFFER
+
+Offer number: PO-2026-001
+Offer date: 06 December 2026
+Valid until: 05 January 2027
+Currency: EUR
+
+
+SUPPLIER
+========
+PDautomation s.r.o.
+Janka Kráľa 1139/12
+900 25 Chorvátsky Grob
+Slovak Republic
+
+Telephone: +421 907 697 540
+Email: pdautomation@pdautomation.eu
+
+Register: Bratislava I
+Section: Sro
+Registration number: 109349/B
+ICO: 50152386
+DIC: 2120212116
+IC DPH: SK2120212116
+
+Bank: FIO Banka, a.s.
+IBAN: SK11 8330 0000 0024 0271 3563
+BIC/SWIFT: FIOZSKBA
+
+
+CUSTOMER
+========
+Denomination/Legal name: AUTOMOTIVE MEXICO BODY SYSTEMS
+Commercial name: ARVIN INNOVATION MEXICO BODY SYSTEMS, S. DE R.L. DE C.V.
+RFC: AIM090105218
+idCIF: 14090194236
+
+Address:
+Autopista de Cuota Mexico Puebla
+KM 117
+No. Exterior 200 (Nave 21)
+Parque Industrial FINSA
+72710 Cuautlancingo, Puebla, Mexico
+
+
+OFFERED SERVICES
+================
+Analysis and updating of the LabVIEW program used for ECU flashing,
+including correction of current issues and implementation of diagnostic
+log-file functionality for Golde Puebla.
+
+
+PRICE
+=====
+Description: Analysis and updating of the LabVIEW ECU-flashing program,
+             issue correction, and diagnostic log-file implementation
+Quantity: 1
+Unit price: EUR 1,500.00
+Subtotal: EUR 1,500.00
+VAT: EUR 0.00
+TOTAL: EUR 1,500.00
+
+
+TERMS
+=====
+This offer is valid for 30 days from the offer date.
+Payment terms: 30 days from the invoice date.
+Cross-border business service; VAT is not charged.
+
+Please confirm acceptance of this offer before work begins.
